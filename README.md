@@ -1,6 +1,6 @@
 uranai-mcp.js
 
-# koyu
+# GraphAbsoluteNumbers
 
 「ニコニコ動画(9)のマイリスト登録を(β)と同じにしたい！」という所から開発が始まり、
 (9)からQまでやってきました。
